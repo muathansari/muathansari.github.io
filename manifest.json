@@ -1,0 +1,19 @@
+{
+  "name": "معاذ الأنصاري",
+  "short_name": "معاذ الأنصاري",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#123B3C",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

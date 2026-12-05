@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muathansari.github.io/sitemap.xml
